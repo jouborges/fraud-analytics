@@ -6,7 +6,7 @@
 
 Projeto de portfólio desenvolvido para explorar padrões em transações financeiras, construir modelos experimentais de classificação de fraudes e apresentar resultados em um dashboard web interativo.
 
-**[Acessar dashboard online](https://jouborges.github.io/tech-guide/)**
+**[Acessar dashboard online](https://jouborges.github.io/fraud-analytics/)**
 
 ## Sobre o projeto
 
