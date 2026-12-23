@@ -1,0 +1,291 @@
+
+/* Fraud Analytics 2.0 — Overview */
+
+.fa-overview {
+    --ov-ink: #17263c;
+    --ov-muted: #64748b;
+    --ov-line: #e2e8f0;
+    --ov-accent: #2563eb;
+    --ov-positive: #087f68;
+    --ov-warning: #b45309;
+    color: var(--ov-ink);
+}
+
+.ov-hero {
+    background: linear-gradient(120deg, #101e33, #1c3554);
+    color: #fff;
+    border-radius: 18px;
+    padding: clamp(24px, 4vw, 48px);
+}
+
+.ov-eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #93b5dc;
+    margin-bottom: 18px;
+}
+
+.ov-hero h1 {
+    max-width: 850px;
+    font-size: clamp(28px, 3.5vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -1.4px;
+    margin: 0 0 18px;
+    color: #fff;
+}
+
+.ov-hero p {
+    max-width: 740px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #c5d4e6;
+    margin: 0;
+}
+
+.ov-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.ov-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: var(--ov-accent);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s ease;
+}
+
+.ov-button:hover {
+    background: #1d4ed8;
+}
+
+.ov-button-secondary {
+    background: transparent;
+    border-color: #607a99;
+    color: #fff;
+}
+
+.ov-button-secondary:hover {
+    background: #294361;
+}
+
+.ov-button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+
+.ov-section {
+    margin-top: 32px;
+}
+
+.ov-section-heading {
+    margin-bottom: 18px;
+}
+
+.ov-section-heading h2 {
+    font-size: 21px;
+    letter-spacing: -.5px;
+    margin: 0 0 8px;
+}
+
+.ov-section-heading p {
+    color: var(--ov-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.ov-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.ov-grid-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ov-card {
+    background: #fff;
+    border: 1px solid var(--ov-line);
+    border-radius: 14px;
+    padding: 24px;
+    min-width: 0;
+}
+
+.ov-card-label {
+    display: block;
+    color: var(--ov-muted);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.ov-value {
+    display: block;
+    color: var(--ov-ink);
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.ov-value-positive {
+    color: var(--ov-positive);
+}
+
+.ov-value-warning {
+    color: var(--ov-warning);
+}
+
+.ov-card p {
+    color: var(--ov-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 12px 0 0;
+}
+
+.ov-card h3 {
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+.ov-insight {
+    border-left: 3px solid var(--ov-accent);
+    background: #f1f5fb;
+    border-radius: 6px 12px 12px 6px;
+    padding: 20px 24px;
+    margin-top: 18px;
+}
+
+.ov-insight h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.ov-insight p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #475569;
+    margin: 0;
+}
+
+.ov-comparison {
+    overflow-x: auto;
+}
+
+.ov-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.ov-table th,
+.ov-table td {
+    text-align: left;
+    padding: 15px 12px;
+    border-bottom: 1px solid var(--ov-line);
+}
+
+.ov-table th {
+    color: var(--ov-muted);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ov-table td:not(:first-child) {
+    font-variant-numeric: tabular-nums;
+}
+
+.ov-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.ov-step-number {
+    display: inline-block;
+    color: var(--ov-accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.ov-link {
+    display: inline-block;
+    color: var(--ov-accent);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 18px;
+}
+
+.ov-link:hover {
+    text-decoration: underline;
+}
+
+.ov-disclaimer {
+    color: var(--ov-muted);
+    font-size: 12px;
+    line-height: 1.8;
+    border-top: 1px solid var(--ov-line);
+    margin-top: 32px;
+    padding-top: 20px;
+}
+
+.ov-status {
+    color: var(--ov-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 16px;
+}
+
+.ov-status-error {
+    color: #b91c1c;
+}
+
+@media (max-width: 1000px) {
+    .ov-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .ov-grid,
+    .ov-grid-two {
+        grid-template-columns: 1fr;
+    }
+
+    .ov-hero {
+        border-radius: 12px;
+    }
+
+    .ov-card {
+        padding: 20px;
+    }
+
+    .ov-hero-actions {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fa-overview *,
+    .fa-overview *::before,
+    .fa-overview *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

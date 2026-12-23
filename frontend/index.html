@@ -8,11 +8,12 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Fraud Analytics | Tech Guide</title>
+    <title>Fraud Analytics | Inteligência de Risco Financeiro</title>
 
     <link rel="stylesheet" href="css/style.css">
 
     <link rel="stylesheet" href="css/experimentos.css">
+    <link rel="stylesheet" href="css/overview.css">
 
     <style>
 
@@ -21,6 +22,7 @@
             display: none !important;
 
         }
+
 
         .fa-page {
 
@@ -306,7 +308,361 @@
 
         <!-- 1. VISAO GERAL -->
 
-        <section id="visao-geral" class="fa-page">
+
+<section id="visao-geral" class="fa-page fa-overview">
+
+    <header class="ov-hero">
+        <span class="ov-eyebrow">
+            Fraud Analytics · Data Science & Machine Learning
+        </span>
+
+        <h1>
+            Como detectar fraudes sem gerar alertas desnecessários?
+        </h1>
+
+        <p>
+            Uma investigação sobre fraudes em transações financeiras,
+            utilizando análise de dados e modelos preditivos para
+            compreender riscos, reduzir falsos alertas e apoiar
+            decisões operacionais.
+        </p>
+
+        <div class="ov-hero-actions">
+            <a class="ov-button"
+               href="laboratorio-decisoes.html">
+                Simular uma decisão
+            </a>
+
+            <a class="ov-button ov-button-secondary"
+               href="case-de-negocio.html">
+                Conhecer o estudo
+            </a>
+        </div>
+    </header>
+
+    <section class="ov-section">
+
+        <div class="ov-section-heading">
+            <h2>O desafio dos dados</h2>
+
+            <p>
+                Identificar eventos raros em um grande volume
+                de transações financeiras.
+            </p>
+        </div>
+
+        <div class="ov-grid">
+
+            <article class="ov-card">
+                <span class="ov-card-label">
+                    Transações analisadas
+                </span>
+
+                <strong class="ov-value"
+                        id="ov-total-transacoes"
+                        data-ov-value>—</strong>
+
+                <p>
+                    Total de registros disponíveis
+                    na base de dados estudada.
+                </p>
+            </article>
+
+            <article class="ov-card">
+                <span class="ov-card-label">
+                    Fraudes registradas
+                </span>
+
+                <strong class="ov-value"
+                        id="ov-total-fraudes"
+                        data-ov-value>—</strong>
+
+                <p>
+                    Transações originalmente classificadas
+                    como fraudulentas no dataset.
+                </p>
+            </article>
+
+            <article class="ov-card">
+                <span class="ov-card-label">
+                    Taxa de fraude
+                </span>
+
+                <strong class="ov-value ov-value-warning"
+                        id="ov-taxa-fraude"
+                        data-ov-value>—</strong>
+
+                <p>
+                    A baixa frequência de fraudes torna
+                    a classificação especialmente desafiadora.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="ov-insight">
+            <h3>Por que isso importa?</h3>
+
+            <p>
+                Um modelo que classificasse todas as transações
+                como legítimas teria uma acurácia aparentemente
+                elevada, mas não identificaria nenhuma fraude.
+                Por isso, precisamos avaliar outras métricas.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="ov-section">
+
+        <div class="ov-section-heading">
+            <h2>Resultados e impacto operacional</h2>
+
+            <p>
+                Comparação entre Regressão Logística e Random Forest
+                em uma mesma amostra de validação, composta por
+                <strong id="ov-validacao-total"
+                        data-ov-value>—</strong>
+                transações e
+                <strong id="ov-validacao-fraudes"
+                        data-ov-value>—</strong>
+                fraudes.
+            </p>
+        </div>
+
+        <div class="ov-grid">
+
+            <article class="ov-card">
+                <span class="ov-card-label">
+                    Redução de falsos alertas
+                </span>
+
+                <strong class="ov-value ov-value-positive"
+                        id="ov-reducao-fp"
+                        data-ov-value>—</strong>
+
+                <p id="ov-fp-contexto" data-ov-value>—</p>
+            </article>
+
+            <article class="ov-card">
+                <span class="ov-card-label">
+                    Redução de alertas totais
+                </span>
+
+                <strong class="ov-value ov-value-positive"
+                        id="ov-reducao-alertas"
+                        data-ov-value>—</strong>
+
+                <p id="ov-alertas-contexto" data-ov-value>—</p>
+            </article>
+
+            <article class="ov-card">
+                <span class="ov-card-label">
+                    Fraudes identificadas pelo Random Forest
+                </span>
+
+                <strong class="ov-value"
+                        id="ov-fraudes-identificadas"
+                        data-ov-value>—</strong>
+
+                <p>
+                    Resultado no limiar de classificação
+                    utilizado na comparação principal.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="ov-insight">
+            <h3>O custo de reduzir alertas</h3>
+
+            <p id="ov-tradeoff" data-ov-value>—</p>
+        </div>
+
+        <div class="ov-insight">
+            <h3>Existe uma alternativa?</h3>
+
+            <p id="ov-cenario-alternativo"
+               data-ov-value>—</p>
+        </div>
+
+    </section>
+
+    <section class="ov-section">
+
+        <div class="ov-section-heading">
+            <h2>Comparação dos modelos</h2>
+
+            <p>
+                Entenda como cada modelo se comportou
+                nos limiares selecionados para o experimento.
+            </p>
+        </div>
+
+        <article class="ov-card ov-comparison">
+
+            <table class="ov-table">
+
+                <thead>
+                    <tr>
+                        <th scope="col">Indicador</th>
+                        <th scope="col">Regressão Logística</th>
+                        <th scope="col">Random Forest</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Limiar de classificação</th>
+                        <td id="ov-lr-limiar" data-ov-value>—</td>
+                        <td id="ov-rf-limiar" data-ov-value>—</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Fraudes identificadas</th>
+                        <td id="ov-lr-tp" data-ov-value>—</td>
+                        <td id="ov-rf-tp" data-ov-value>—</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Falsos alertas</th>
+                        <td id="ov-lr-fp" data-ov-value>—</td>
+                        <td id="ov-rf-fp" data-ov-value>—</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Fraudes não detectadas</th>
+                        <td id="ov-lr-fn" data-ov-value>—</td>
+                        <td id="ov-rf-fn" data-ov-value>—</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Alertas totais</th>
+                        <td id="ov-lr-alertas" data-ov-value>—</td>
+                        <td id="ov-rf-alertas" data-ov-value>—</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">
+                            Alertas corretos (Precision)
+                        </th>
+                        <td id="ov-lr-precision" data-ov-value>—</td>
+                        <td id="ov-rf-precision" data-ov-value>—</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">
+                            Fraudes detectadas (Recall)
+                        </th>
+                        <td id="ov-lr-recall" data-ov-value>—</td>
+                        <td id="ov-rf-recall" data-ov-value>—</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </article>
+
+        <div class="ov-insight">
+            <h3>Como interpretar as métricas?</h3>
+
+            <p>
+                Precision indica quantos alertas emitidos
+                correspondem a fraudes reais. Recall indica
+                quantas das fraudes existentes foram identificadas.
+                O limiar define a pontuação mínima utilizada
+                para sinalizar uma transação como suspeita.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="ov-section">
+
+        <div class="ov-section-heading">
+            <h2>Explore o projeto</h2>
+
+            <p>
+                Conheça as etapas da investigação,
+                dos dados à tomada de decisão.
+            </p>
+        </div>
+
+        <div class="ov-grid">
+
+            <article class="ov-card">
+                <span class="ov-step-number">01 · DADOS</span>
+
+                <h3>Análise exploratória</h3>
+
+                <p>
+                    Investigue as características das transações
+                    legítimas e fraudulentas.
+                </p>
+
+                <a class="ov-link"
+                   href="#transacoes"
+                   data-go="transacoes">
+                    Explorar transações &rarr;
+                </a>
+            </article>
+
+            <article class="ov-card">
+                <span class="ov-step-number">02 · MODELOS</span>
+
+                <h3>Machine Learning</h3>
+
+                <p>
+                    Compare algoritmos, métricas de classificação
+                    e importância das variáveis.
+                </p>
+
+                <a class="ov-link"
+                   href="#experimentos"
+                   data-go="experimentos">
+                    Explorar modelos &rarr;
+                </a>
+            </article>
+
+            <article class="ov-card">
+                <span class="ov-step-number">03 · DECISÕES</span>
+
+                <h3>Simulador de risco</h3>
+
+                <p>
+                    Experimente diferentes limiares e custos
+                    hipotéticos para avaliar decisões operacionais.
+                </p>
+
+                <a class="ov-link"
+                   href="laboratorio-decisoes.html">
+                    Simular cenários &rarr;
+                </a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <div class="ov-disclaimer">
+        <strong>Sobre os resultados:</strong>
+        este projeto possui finalidade educacional e experimental.
+        Os resultados foram obtidos em uma amostra de validação
+        utilizada durante o desenvolvimento dos modelos.
+        Não representam desempenho comprovado em produção,
+        economia financeira realizada ou monitoramento em tempo real.
+
+        <p id="ov-status"
+           class="ov-status"
+           role="status">
+            Carregando indicadores experimentais...
+        </p>
+    </div>
+
+    <hr style="border:0; border-top:1px solid #e2e8f0; margin:32px 0;">
+
 
             <header class="page-header">
 
@@ -1427,6 +1783,8 @@
         })();
 
     </script>
+
+<script src="js/overview.js"></script>
 
 </body>
 
